@@ -1,0 +1,420 @@
+/* General Page Styles */
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #4E4B31; /* Earthy Brown Text */
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-image: url(../images/crop3.jpg); /* Agricultural Image */
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* Links Styling */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Main Container */
+.main {
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* Header Styling */
+.header {
+    color: brown; /* Dark Brown */
+    text-align: center;
+    padding: 10px 0;
+}
+
+.header h1 {
+    font-size: 2.5em;
+    font-weight: bold;
+    margin: 0;
+}
+
+.header h1 a {
+    color: brown; /* Dark Brown */
+    font-size: 30px;
+    letter-spacing: 1px;
+}
+
+/* Navigation Bar */
+.menu_nav {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.menu_nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu_nav ul li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+.menu_nav ul li a {
+    color: brown; /* Dark Brown */
+    font-size: 1.0em;
+    text-transform: uppercase;
+    padding: 12px 20px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.menu_nav ul li a:hover {
+    color: #4E2A1F; /* Rich Dark Brown */
+}
+
+/* Dropdown Styling */
+.menu_nav .dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.menu_nav .dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #fff;
+    min-width: 400px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+.menu_nav .dropdown-content li a {
+    color: brown; /* Dark Brown */
+    padding: 7px;
+    font-size: 1.1em;
+    display: block;
+    text-align: left;
+    background: #fff;
+}
+
+.menu_nav .dropdown-content li a:hover {
+    background-color: #F1E0C6; /* Light Beige */
+    color: #4E2A1F; /* Rich Dark Brown */
+}
+
+.menu_nav .dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.menu_nav .dropdown:hover .dropbtn {
+    color: #fff;
+}
+
+/* Slider Container */
+.slider {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+}
+
+/* Image Styling */
+#imgslider img {
+    width: 100%;
+    height: 86vh;
+    display: block;
+}
+
+/* Overlay Content Styling */
+.slider-text {
+    position: absolute;
+    top: 50%; /* Position it at the center vertically */
+    left: 50%; /* Position it at the center horizontally */
+    transform: translate(-50%, -50%); /* Adjust the position to the true center */
+    color: #F57C00;
+    text-align: center;
+    border-radius: 8px; /* Optional: Adds rounded corners to the content box */
+    width: 80%; /* You can adjust this width */
+}
+
+/* Heading Text Styling */
+.slider-text h2 {
+    font-size: 40px;
+    font-weight: bold;
+    margin: 0;
+    color: #fff; /* White text for the heading */
+    text-shadow: 2px 2px 4px rgba(255, 87, 34, 0.527); /* Optional: Adds shadow for better readability */
+}
+
+/* Content Section */
+.content {
+    margin: 40px auto;
+    width: 100%;
+}
+
+.mainbar {
+    display: flex;
+    justify-content: center;
+}
+
+.article {
+    margin-top: 30px;
+    margin-bottom: 30px;
+    background-color: #ffffff8f; /* Off-white for content area */
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 1000px;
+}
+
+.article h2 {
+    font-size: 1.8em;
+    color: brown; /* Dark Brown */
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.article p {
+    font-size: 1.2em;
+    color: #4E4B31; /* Earthy Brown */
+    line-height: 1.6;
+}
+
+.img {
+    margin-top: 2px;
+    text-align: center;
+}
+
+.img img {
+    width: 100%;
+    max-width: 1000px;
+    border-radius: 8px;
+}
+
+/* Footer */
+.footer {
+    background-color: brown; /* Dark Brown */
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 0.9em;
+}
+
+/* Form Container */
+.form-container {
+    padding: 30px;
+}
+
+/* Center the image */
+.img-container {
+    text-align: center;
+}
+
+.img-container img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Table Styling */
+form table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+form td {
+    padding: 12px;
+    vertical-align: middle;
+}
+
+/* Label Styling */
+form label {
+    font-size: 1.1em;
+    color: brown; /* Dark Brown */
+    font-weight: bold;
+    text-align: left;
+}
+
+/* Input Styling */
+form input.text, select.text, textarea.text {
+    padding: 12px;
+    font-size: 1em;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+form input.text:focus {
+    border-color: brown; /* Dark Brown */
+    outline: none;
+}
+
+/* Form Actions Styling */
+.form-actions {
+    text-align: center;
+}
+
+.register-link {
+    color: brown; /* Dark Brown */
+    font-weight: bold;
+    text-decoration: none;
+    display: block;
+}
+
+form .LOGIN {
+    background-color: brown; /* Dark Brown */
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1.1em;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    width: 50%;
+}
+
+form .LOGIN:hover {
+    background-color: #4E2A1F; /* Rich Dark Brown */
+}
+
+/* Styling for the "Back" link */
+form p {
+    font-size: 1em;
+    text-align: center;
+}
+
+form p a {
+    color: brown; /* Dark Brown */
+    text-decoration: underline;
+}
+
+/* Article 1 Styling */
+.article1 {
+    margin-top: 30px;
+    background-color: #ffffff71; /* Off-white */
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+.article1 h2 {
+    font-size: 1.8em;
+    color: brown; /* Dark Brown */
+    text-align: center;
+}
+
+.article1 p {
+    font-size: 1.2em;
+    color: #4E4B31; /* Earthy Brown */
+    line-height: 1.6;
+}
+
+/* Table Styling */
+.styled-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #F1E0C6; /* Light Beige */
+    margin: 20px 0;
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Table Header Styling */
+.styled-table thead {
+    background-color: brown; /* Dark Brown */
+    color: #fff;
+}
+
+.styled-table th {
+    padding: 12px 15px;
+    text-align: left;
+    font-size: 16px;
+}
+
+/* Table Row Styling */
+.styled-table tbody tr {
+    background-color: #fff; /* Pure white */
+    border-bottom: 1px solid #ddd;
+}
+
+.styled-table td {
+    padding: 12px 15px;
+    text-align: left;
+    font-size: 14px;
+}
+
+/* Hover Effect for Table Rows */
+.styled-table tbody tr:hover {
+    background-color: #F1E0C6; /* Light Beige */
+}
+
+/* Styling for Images in the Table */
+.user-img-link {
+    display: inline-block;
+    text-decoration: none;
+}
+
+.user-img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #ddd;
+}
+
+/* Status Link Styling */
+.status-link {
+    color: white;
+    background-color: brown; /* Dark Brown */
+    padding: 5px 10px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.status-link:hover {
+    background-color: #4E2A1F; /* Rich Dark Brown */
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    .styled-table {
+        font-size: 12px;
+    }
+
+    .styled-table th, .styled-table td {
+        padding: 8px;
+    }
+
+    .user-img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .status-link {
+        font-size: 12px;
+        padding: 3px 6px;
+    }
+}
+
+/* Iframe Styling */
+iframe {
+    border: none;
+    max-width: 100%;
+    height: 400px;
+    margin: 20px 0;
+    box-sizing: border-box;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
